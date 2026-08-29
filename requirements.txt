@@ -1,0 +1,13 @@
+streamlit>=1.32.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+pandas>=2.0.0
+pymoo>=0.6.0
+Pillow>=10.0.0
+networkx>=3.0
+reportlab>=4.0.0
+openai>=1.30.0
+python-dotenv>=1.0.0
+
+# Trained AI pipeline (Graph VAE + Geometry Predictor)
+torch>=2.1.0
